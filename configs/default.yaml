@@ -1,0 +1,35 @@
+project_name: autogreen-macbert
+seed: 42
+
+model:
+  model_name_or_path: hfl/chinese-macbert-base
+  num_main_labels: 3
+  num_action_labels: 9
+  dropout: 0.1
+
+data:
+  max_length: 128
+  text_col: text
+  main_label_col: main_label
+  mixed_col: mixed_flag
+  action_cols:
+    - energy_saving
+    - emission_reduction
+    - clean_production
+    - green_rd
+    - green_supply_chain
+    - battery_recycling
+    - green_products_services
+    - environmental_compliance
+    - environmental_management_investment
+
+training:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  lambda_mixed: 0.3
+  lambda_action: 0.5
+  grad_clip: 1.0
+  save_best_metric: macro_f1

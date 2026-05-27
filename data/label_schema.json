@@ -1,0 +1,22 @@
+{
+  "main_labels": {
+    "0": "non_green",
+    "1": "symbolic_green",
+    "2": "substantive_green"
+  },
+  "action_labels": [
+    "energy_saving",
+    "emission_reduction",
+    "clean_production",
+    "green_rd",
+    "green_supply_chain",
+    "battery_recycling",
+    "green_products_services",
+    "environmental_compliance",
+    "environmental_management_investment"
+  ],
+  "mixed_flag": {
+    "0": "not mixed",
+    "1": "contains both symbolic expressions and substantive action information"
+  }
+}
